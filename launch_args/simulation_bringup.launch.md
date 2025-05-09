@@ -5,19 +5,31 @@
 ```
 [ERROR] Failed to show args for `/home/runner/work/arcs_cohort_bringup/arcs_cohort_bringup/ros_ws/install/arcs_cohort_bringup/share/arcs_cohort_bringup/launch/simulation_bringup.launch.py`:
 Traceback (most recent call last):
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/ament_index_python/packages.py", line 60, in get_package_prefix
+    content, package_prefix = get_resource('packages', package_name)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/ament_index_python/resources.py", line 92, in get_resource
+    raise LookupError(
+LookupError: Could not find the resource 'arcs_cohort_gazebo_sim' of type 'packages'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
   File "/opt/ros/jazzy/lib/python3.12/site-packages/launch/launch_description_sources/any_launch_file_utilities.py", line 58, in get_launch_description_from_any_launch_file
     return loader(launch_file_path)
            ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/launch/launch_description_sources/python_launch_file_utilities.py", line 64, in get_launch_description_from_python_launch_file
-    launch_file_module = load_python_launch_file_as_module(python_launch_file_path)
-                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/launch/launch_description_sources/python_launch_file_utilities.py", line 39, in load_python_launch_file_as_module
-    loader.exec_module(mod)
-  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
-  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
-  File "/home/runner/work/arcs_cohort_bringup/arcs_cohort_bringup/ros_ws/install/arcs_cohort_bringup/share/arcs_cohort_bringup/launch/simulation_bringup.launch.py", line 20, in <module>
-    from nav2_common.launch import ReplaceString
-ModuleNotFoundError: No module named 'nav2_common'
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/launch/launch_description_sources/python_launch_file_utilities.py", line 70, in get_launch_description_from_python_launch_file
+    return getattr(launch_file_module, 'generate_launch_description')()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/arcs_cohort_bringup/arcs_cohort_bringup/ros_ws/install/arcs_cohort_bringup/share/arcs_cohort_bringup/launch/simulation_bringup.launch.py", line 32, in generate_launch_description
+    get_package_share_directory(gazebo_sim_pkg),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/ament_index_python/packages.py", line 82, in get_package_share_directory
+    path = os.path.join(get_package_prefix(package_name), 'share', package_name)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/ament_index_python/packages.py", line 62, in get_package_prefix
+    raise PackageNotFoundError(
+ament_index_python.packages.PackageNotFoundError: "package 'arcs_cohort_gazebo_sim' not found, searching: ['/home/runner/work/arcs_cohort_bringup/arcs_cohort_bringup/ros_ws/install/arcs_cohort_bringup', '/opt/ros/jazzy']"
 
 The above exception was the direct cause of the following exception:
 
@@ -37,7 +49,7 @@ Traceback (most recent call last):
   File "/opt/ros/jazzy/lib/python3.12/site-packages/launch/launch_description_sources/any_launch_file_utilities.py", line 61, in get_launch_description_from_any_launch_file
     raise InvalidLaunchFileError(extension, likely_errors=exceptions)
 launch.invalid_launch_file_error.InvalidLaunchFileError: Caught multiple exceptions when trying to load file of format [py]:
- - ModuleNotFoundError: No module named 'nav2_common'
+ - PackageNotFoundError: "package 'arcs_cohort_gazebo_sim' not found, searching: ['/home/runner/work/arcs_cohort_bringup/arcs_cohort_bringup/ros_ws/install/arcs_cohort_bringup', '/opt/ros/jazzy']"
  - InvalidFrontendLaunchFileError: The launch file may have a syntax error, or its format is unknown
 
 ```
