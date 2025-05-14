@@ -1,13 +1,10 @@
-# wiki/Home.template.md
+#  Documentation
 
-# Welcome to {{ github.event.repository.name }}
-
-This is the wiki page for the project.
+Welcome to the documentation for ``!
 
 ## Launch Files
 
-{{ launch_docs_section }}
+Below is a list of available launch files in this package:
 
-## Other Sections
 
-Feel free to write more about your project here.
+_No launch files found._
