@@ -7,7 +7,7 @@ Welcome to the documentation for `{{ repo_name }}`!
 Below is a list of available launch files in this package:
 
 {% for file in launch_docs %}
-- [{{ file.title }}](launch_args/{{ file.name }})
+- [{{ file.title }}]({{ file.name[:-3] }})
 {% else %}
 _No launch files found._
 {% endfor %}
