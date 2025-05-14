@@ -1,10 +1,10 @@
-# arcs_cohort_bringup Documentation
+# arcs_cohort_bringup Package Documentation
 
-Welcome to the documentation for `arcs_cohort_bringup`!
+The `arcs_cohort_bringup` package provides unified launch files and configuration entrypoints for deploying the CoHORT multi-rover autonomy stack both in simulation and in real-world setups. It orchestrates the initialization of perception, navigation, control, and simulation components across other packages in the stack.
 
 ## Launch Files
 
 Below is a list of available launch files in this package:
 
 
-- [Simulation bringup.launch](launch_args/simulation_bringup.launch.md)
+- [Simulation bringup.launch](simulation_bringup.launch)
