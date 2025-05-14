@@ -1,10 +1,10 @@
-#  Documentation
+# arcs_cohort_bringup Documentation
 
-Welcome to the documentation for ``!
+Welcome to the documentation for `arcs_cohort_bringup`!
 
 ## Launch Files
 
 Below is a list of available launch files in this package:
 
 
-_No launch files found._
+- [Simulation bringup.launch](launch_args/simulation_bringup.launch.md)

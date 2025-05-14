@@ -1,3 +1,5 @@
+<!-- package: arcs_cohort_bringup -->
+
 # `simulation_bringup.launch.py`
 
 **Path**: `src/arcs_cohort_bringup/launch/simulation_bringup.launch.py`
