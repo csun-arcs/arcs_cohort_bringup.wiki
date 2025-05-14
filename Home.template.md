@@ -1,6 +1,6 @@
-# {{ repo_name }} Documentation
+# {{ repo_name }} Package Documentation
 
-Welcome to the documentation for `{{ repo_name }}`!
+The `{{ repo_name }}` package provides unified launch files and configuration entrypoints for deploying the CoHORT multi-rover autonomy stack both in simulation and in real-world setups. It orchestrates the initialization of perception, navigation, control, and simulation components across other packages in the stack.
 
 ## Launch Files
 
