@@ -49,6 +49,10 @@ Arguments (pass arguments as '<name>:=<value>'):
         Point cloud topic to be used by navigation.
         (default: 'camera/points/filtered/base')
 
+    'odom_topic':
+        Odometry topic to be used by navigation.
+        (default: 'odometry/filtered')
+
     'local_costmap_plugins':
         YAML-style list of plugins to use in the local costmap.
         (default: '["static_layer", "obstacle_layer", "voxel_layer", "inflation_layer"]')
