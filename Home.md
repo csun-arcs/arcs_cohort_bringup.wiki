@@ -6,4 +6,4 @@ The `arcs_cohort_bringup` package provides unified launch files and configuratio
 
 Below is a list of available launch files in this package:
 
-- `Simulation Bringup`: [.](simulation_bringup.launch)
+- `Simulation Bringup`: [simulation_bringup.launch](simulation_bringup.launch)
