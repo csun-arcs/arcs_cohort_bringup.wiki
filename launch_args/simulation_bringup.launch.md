@@ -137,6 +137,18 @@ Arguments (pass arguments as '<name>:=<value>'):
         Launch robot teleop with keyboard.
         (default: 'false')
 
+    'use_clock_bridge':
+        Use Gazebo-to-ROS clock bridge
+        (default: 'true')
+
+    'use_gazebo':
+        Launch Gazebo
+        (default: 'true')
+
+    'use_spawner':
+        Use spawn entity node to spawn robot model.
+        (default: 'true')
+
     'gz_args':
         Arguments to be passed to Gazebo Sim
         (default: '')
@@ -155,6 +167,10 @@ Arguments (pass arguments as '<name>:=<value>'):
 
     'debugger':
         Run in Debugger
+        (default: 'false')
+
+    'debug_env':
+        Debug environment variables
         (default: 'false')
 
     'on_exit_shutdown':
