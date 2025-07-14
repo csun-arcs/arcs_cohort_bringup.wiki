@@ -77,6 +77,10 @@ Arguments (pass arguments as '<name>:=<value>'):
         no description given
         (default: 'true')
 
+    'use_camera':
+        no description given
+        (default: 'true')
+
     'use_lidar':
         no description given
         (default: 'false')
